@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hello world, I'm ElectricDaffyTiger 🧪
 
-<!--
-**ElectricDaffyTiger/ElectricDaffyTiger** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Researcher · Exploring Bash
 
-Here are some ideas to get you started:
+**What do you do?**
+I'm a researcher. Lifelong learner. Based in Oxford, UK.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**What do you work with?**
+C++ & Python, Lua, Ruby, Perl, JavaScript, Bash.
+
+**What do you do outside of code?**
+Enjoys mechanical keyboards and fantasy books. Will happily debate editor themes.
+
+**What are you interested in?**
+Mostly testing, web performance and type systems.
+
+**Which languages do you speak?**
+Native Serbian, fluent Japanese.
+
+_Feel free to reach out if something here resonates._
